@@ -43,14 +43,6 @@ pasatiempos: Programar, música y anime
 | [**SyncSentry**](https://github.com/MauDevVR/SyncSentry) | Analizador y auto-fixer de networking con Roslyn para VRChat UdonSharp | C# |
 | [**blender-rich-presence**](https://github.com/MauDevVR/blender-rich-presence) | Extensión de Discord Rich Presence para Blender | Python |
 
-## 📌 En qué estoy
-
-| Proyecto | Estado |
-|:---|:---:|
-| Herramientas para mundos de VRChat | 🔥 En progreso |
-| Investigación en IA | 🧠 Explorando |
-| Contribuir a open source | 🌱 Iniciando |
-
 ## 📊 Estadísticas
 
 <div align="center">
