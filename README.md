@@ -4,6 +4,8 @@
 
 ![Visitas](https://komarev.com/ghpvc/?username=MauDevVR&color=ff7eb3&style=for-the-badge&label=VISITAS)
 
+**🇲🇽 Español** · [🇺🇸 English](./README.en.md) · [🇯🇵 日本語](./README.ja.md) · [🇰🇷 한국어](./README.ko.md) · [🇫🇷 Français](./README.fr.md)
+
 </div>
 
 ---
